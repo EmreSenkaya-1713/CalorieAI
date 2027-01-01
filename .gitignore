@@ -1,0 +1,15 @@
+node_modules/
+.env
+.env.*
+!.env.example
+.expo/
+coverage/
+*.log
+.DS_Store
+calorie-ai-api/public/
+calorie-ai-api/uploads/*
+!calorie-ai-api/uploads/.gitkeep
+uygulama_fotoğraflar/
+CalorieAI.txt
+.readme-preview.png
+.verification-export/

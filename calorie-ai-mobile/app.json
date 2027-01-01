@@ -1,0 +1,38 @@
+{
+  "expo": {
+    "name": "CalorieAI",
+    "slug": "calorie-ai-mobile",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "backgroundColor": "#F3FAF6",
+    "web": {
+      "bundler": "metro",
+      "output": "single"
+    },
+    "ios": {
+      "supportsTablet": false,
+      "infoPlist": {
+        "NSCameraUsageDescription": "Yemek fotoğrafı çekip kalori tahmini yapmak için kamera erişimi gereklidir.",
+        "NSPhotoLibraryUsageDescription": "Galeriden yemek fotoğrafı seçmek için fotoğraf erişimi gereklidir."
+      }
+    },
+    "android": {
+      "permissions": [
+        "android.permission.CAMERA",
+        "android.permission.READ_MEDIA_IMAGES"
+      ]
+    },
+    "plugins": [
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "Galeriden yemek fotoğrafı seçmek için izin verin.",
+          "cameraPermission": "Yemek fotoğrafı çekmek için kamera izni verin."
+        }
+      ],
+      "expo-asset",
+      "expo-notifications"
+    ]
+  }
+}

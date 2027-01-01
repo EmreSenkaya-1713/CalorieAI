@@ -1,0 +1,33 @@
+export const colors = {
+  bg: '#F3FAF6',
+  card: '#FFFFFF',
+  cardAlt: '#E8F4EF',
+  border: '#D0E5DB',
+  primary: '#007D70',
+  primaryDark: '#00665B',
+  onPrimary: '#FFFFFF',
+  accent: '#006F9E',
+  protein: '#7152C7',
+  carbs: '#A85A00',
+  fat: '#C53770',
+  danger: '#B92F4B',
+  text: '#173B35',
+  muted: '#49665E',
+  mintSurface: '#DDF5E8',
+  mintBorder: '#B5E5CF',
+  blueSurface: '#E5F5FF',
+  blueBorder: '#B9DFF2',
+  peachSurface: '#FFF1E4',
+  lilacSurface: '#F0EBFF',
+  dangerSurface: '#FCE7EC',
+  warningSurface: '#FFF2D2',
+  warningBorder: '#D69B3D',
+  warningText: '#704500',
+};
+
+export const mealTypeLabels = {
+  breakfast: 'Kahvaltı',
+  lunch: 'Öğle',
+  dinner: 'Akşam',
+  snack: 'Ara Öğün',
+};
