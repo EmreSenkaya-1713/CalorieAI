@@ -4,9 +4,17 @@ Fotoğraf, barkod ve manuel kayıtlarla öğünlerini takip edebileceğin mobil 
 
 ## Ekranlar
 
-| Giriş | Yemek tarayıcı |
-| --- | --- |
-| ![CalorieAI giriş ekranı](docs/screenshots/login.jpg) | ![Fotoğraf ve barkod tarayıcı](docs/screenshots/scanner.jpg) |
+| Giriş | Günlük panel | Yemek tarayıcı |
+| --- | --- | --- |
+| ![Giriş](docs/screenshots/login.jpg) | ![Günlük panel](docs/screenshots/dashboard.jpg) | ![Yemek tarayıcı](docs/screenshots/scanner.jpg) |
+
+| Barkod | Öğün geçmişi | Öğün ekleme |
+| --- | --- | --- |
+| ![Barkod](docs/screenshots/barcode.jpg) | ![Öğün geçmişi](docs/screenshots/history.jpg) | ![Öğün ekleme](docs/screenshots/add-meal.jpg) |
+
+| Panel geçmişi | Profil | Profil ayarları |
+| --- | --- | --- |
+| ![Panel geçmişi](docs/screenshots/panel-history.jpg) | ![Profil](docs/screenshots/profile.jpg) | ![Profil ayarları](docs/screenshots/profile-settings.jpg) |
 
 ## Özellikler
 
@@ -104,10 +112,3 @@ npm test
 ```
 
 Testler API sağlık kontrolünü, yetkilendirmeyi, besin hesaplamalarını, barkod yanıtlarını, tarih sorgularını ve kilo kaydını kapsar.
-
-## Yapılandırma ve gizlilik
-
-- `.env` dosyalarını, API anahtarlarını ve kullanıcı fotoğraflarını GitHub’a yüklemeyin.
-- Örnek ortam dosyaları `.env.example` olarak sağlanır. SQL Server bağlantısı ve AI sağlayıcısı yerel ortamda yapılandırılır.
-- Yüklenen fotoğraflar ve oluşturulan web çıktısı Git tarafından izlenmez.
-- Görsel analiz değerleri tahminidir. Open Food Facts verilerinin eksik olduğu ürünlerde manuel kayıt kullanılabilir.
